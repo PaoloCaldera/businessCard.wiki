@@ -1,5 +1,3 @@
-# Business Card
-
 The Business Card application is composed of a single screen, represented here below.<br>
 The layout of the activity has been designed with Jetpack Compose.
 
